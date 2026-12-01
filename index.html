@@ -3,56 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI WORLD — каталог полезных инструментов искусственного интеллекта, обзоры и практические инструкции.">
+  <meta name="description" content="AI WORLD — независимый каталог AI-инструментов, сравнения и практические инструкции на русском и английском.">
   <meta name="theme-color" content="#0b1020">
   <title>AI WORLD — каталог AI-инструментов</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="AI WORLD home"><span class="brand-mark">✦</span> AI <b>WORLD</b></a>
-    <nav><a href="#catalog" data-i18n="navCatalog">Каталог</a><a href="#guides" data-i18n="navGuides">Гайды</a><a href="#about" data-i18n="navAbout">О проекте</a></nav>
-    <div class="top-actions">
-      <button id="langToggle" class="lang" aria-label="Switch language">EN</button>
-      <a class="submit-link" href="mailto:hello@example.com?subject=AI%20WORLD%20-%20добавить%20инструмент" data-i18n="suggest">Предложить AI</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">ТВОЙ НАВИГАТОР В МИРЕ ИИ</span></div>
-      <h1 data-i18n="heroTitle">Найди свой следующий<br><span>AI-инструмент.</span></h1>
-      <p data-i18n="heroText">Подборка нейросетей для работы, творчества и повседневных задач — в одном месте.</p>
-      <div class="hero-search">
-        <span>⌕</span><input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Например: генерация изображений">
-        <button id="searchButton" data-i18n="searchButton">Найти</button>
-      </div>
-      <div class="quick-tags"><button data-filter="all" class="tag active" data-i18n="allTools">Все инструменты</button><button data-filter="text" class="tag">✍️ <span data-i18n="textTag">Текст</span></button><button data-filter="image" class="tag">🎨 <span data-i18n="imageTag">Изображения</span></button><button data-filter="video" class="tag">🎬 <span data-i18n="videoTag">Видео</span></button><button data-filter="audio" class="tag">🎧 <span data-i18n="audioTag">Аудио</span></button></div>
-    </section>
-
-    <section id="catalog" class="section">
-      <div class="section-head"><div><div class="eyebrow" data-i18n="directory">ДИРЕКТОРИЯ</div><h2 data-i18n="catalogTitle">Популярные инструменты</h2></div><span class="count" id="resultCount"></span></div>
-      <div class="filters"><label for="categorySelect" data-i18n="filterLabel">Категория</label><select id="categorySelect"><option value="all" data-i18n="allCategories">Все категории</option><option value="text">Текст</option><option value="image">Изображения</option><option value="video">Видео</option><option value="audio">Аудио</option><option value="productivity">Продуктивность</option></select><select id="priceSelect" aria-label="Price"><option value="all" data-i18n="anyPrice">Любая модель оплаты</option><option value="free" data-i18n="free">Есть бесплатный тариф</option><option value="paid" data-i18n="paid">Платный</option></select></div>
-      <div id="toolGrid" class="tool-grid"></div>
-      <p id="emptyState" class="empty" hidden data-i18n="empty">Ничего не найдено. Попробуй изменить запрос или фильтр.</p>
-    </section>
-
-    <section id="guides" class="section guides">
-      <div class="section-head"><div><div class="eyebrow" data-i18n="learn">БАЗА ЗНАНИЙ</div><h2 data-i18n="guidesTitle">Начни пользоваться ИИ</h2></div></div>
-      <div class="guide-grid">
-        <article class="guide-card"><span class="guide-icon">01</span><h3 data-i18n="guide1Title">Как выбрать нейросеть</h3><p data-i18n="guide1Text">Определи задачу, проверь бесплатный тариф и сравни качество результата.</p><span class="read-time" data-i18n="read5">5 минут</span></article>
-        <article class="guide-card"><span class="guide-icon">02</span><h3 data-i18n="guide2Title">Как писать промпты</h3><p data-i18n="guide2Text">Укажи роль, контекст, желаемый формат и ограничения — так ответы станут точнее.</p><span class="read-time" data-i18n="read7">7 минут</span></article>
-        <article class="guide-card"><span class="guide-icon">03</span><h3 data-i18n="guide3Title">ИИ для экономии времени</h3><p data-i18n="guide3Text">Автоматизируй черновики, резюме, идеи и рутинные рабочие процессы.</p><span class="read-time" data-i18n="read4">4 минуты</span></article>
-      </div>
-    </section>
-
-    <section id="about" class="about">
-      <div><div class="eyebrow" data-i18n="aboutEyebrow">ОБ AI WORLD</div><h2 data-i18n="aboutTitle">Меньше поиска.<br>Больше возможностей.</h2></div>
-      <p data-i18n="aboutText">AI WORLD помогает ориентироваться в быстро меняющемся мире искусственного интеллекта. Каталог будет пополняться новыми сервисами, сравнениями и практическими материалами.</p>
-    </section>
-  </main>
-
-  <footer><a class="brand" href="#"><span class="brand-mark">✦</span> AI <b>WORLD</b></a><span data-i18n="footer">Независимый каталог AI-инструментов. Проверяй условия сервисов на их официальных сайтах.</span><span>© <span id="year"></span> AI WORLD</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✦</span> AI <b>WORLD</b></a>
+  <nav><a href="#catalog" data-i18n="navCatalog">Каталог</a><a href="#guides" data-i18n="navGuides">Гайды</a><a href="#partners" data-i18n="navPartners">Партнёрам</a><a href="#about" data-i18n="navAbout">О проекте</a></nav>
+  <button id="langToggle" class="lang" type="button">EN</button>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">✦ <span data-i18n="eyebrow">ТВОЙ НАВИГАТОР В МИРЕ ИИ</span></div>
+  <h1 data-i18n="heroTitle">Найди свой следующий<br><span>AI-инструмент.</span></h1>
+  <p data-i18n="heroText">Подборка нейросетей для работы, творчества и повседневных задач — в одном месте.</p>
+  <div class="hero-search"><input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Например: генерация изображений"><button id="searchButton" data-i18n="searchButton">Найти</button></div>
+  <div class="quick-tags">
+    <button data-filter="all" class="tag active" data-i18n="allTools">Все инструменты</button>
+    <button data-filter="text" class="tag">✍️ <span data-i18n="textTag">Текст</span></button>
+    <button data-filter="image" class="tag">🎨 <span data-i18n="imageTag">Изображения</span></button>
+    <button data-filter="video" class="tag">🎬 <span data-i18n="videoTag">Видео</span></button>
+    <button data-filter="audio" class="tag">🎧 <span data-i18n="audioTag">Аудио</span></button>
+  </div>
+</section>
+<section id="catalog" class="section">
+  <div class="section-head"><div class="eyebrow" data-i18n="directory">ДИРЕКТОРИЯ</div><h2 data-i18n="catalogTitle">Популярные инструменты</h2><span id="resultCount" class="count"></span></div>
+  <div class="filters"><label for="categorySelect" data-i18n="filterLabel">Категория</label><select id="categorySelect"><option value="all" data-i18n="allCategories">Все категории</option><option value="text">Текст / Text</option><option value="image">Изображения / Images</option><option value="video">Видео / Video</option><option value="audio">Аудио / Audio</option><option value="productivity">Продуктивность / Productivity</option></select><select id="priceSelect" aria-label="Pricing"><option value="all" data-i18n="anyPrice">Любая модель оплаты</option><option value="free" data-i18n="free">Есть бесплатный тариф</option><option value="paid" data-i18n="paid">Платный</option></select></div>
+  <div id="toolGrid" class="tool-grid"></div><p id="emptyState" class="empty" hidden data-i18n="empty">Ничего не найдено. Попробуй изменить запрос или фильтр.</p>
+</section>
+<section id="guides" class="section">
+  <div class="eyebrow" data-i18n="learn">БАЗА ЗНАНИЙ</div><h2 data-i18n="guidesTitle">Начни пользоваться ИИ</h2>
+  <div class="guide-grid">
+    <article class="guide-card"><span>01</span><h3 data-i18n="guide1Title">Как выбрать нейросеть</h3><p data-i18n="guide1Text">Определи задачу, проверь бесплатный тариф и сравни качество результата.</p></article>
+    <article class="guide-card"><span>02</span><h3 data-i18n="guide2Title">Как писать промпты</h3><p data-i18n="guide2Text">Укажи роль, контекст, желаемый формат и ограничения — так ответы станут точнее.</p></article>
+    <article class="guide-card"><span>03</span><h3 data-i18n="guide3Title">ИИ для экономии времени</h3><p data-i18n="guide3Text">Автоматизируй черновики, резюме, идеи и рутинные рабочие процессы.</p></article>
+  </div>
+</section>
+<section id="partners" class="section partner-panel">
+  <div class="eyebrow" data-i18n="partnerEyebrow">СОТРУДНИЧЕСТВО</div><h2 data-i18n="partnerTitle">Партнёрские рекомендации</h2>
+  <p data-i18n="partnerText">Мы будем отмечать партнёрские ссылки отдельно. Если вы переходите по такой ссылке и покупаете продукт, AI WORLD может получить комиссию — для вас цена не меняется.</p>
+  <p class="muted" data-i18n="partnerNote">Пока партнёрские ссылки не подключены. Мы добавим их только после одобрения соответствующих программ.</p>
+</section>
+<section id="about" class="about"><div><div class="eyebrow" data-i18n="aboutEyebrow">ОБ AI WORLD</div><h2 data-i18n="aboutTitle">Меньше поиска.<br>Больше возможностей.</h2></div><p data-i18n="aboutText">AI WORLD — независимый каталог. Условия, цены и доступность бесплатных тарифов могут меняться; проверяйте их на официальных сайтах сервисов.</p></section>
+</main>
+<footer><a class="brand" href="#">✦ AI <b>WORLD</b></a><span data-i18n="footer">Независимый каталог AI-инструментов. Партнёрские ссылки будут явно отмечены.</span><span>© <span id="year"></span> AI WORLD</span></footer>
+<script src="script.js"></script>
+</body></html>
