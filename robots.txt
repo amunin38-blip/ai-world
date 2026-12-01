@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amunin38-blip.github.io/ai-world/sitemap.xml

@@ -5,7 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="AI WORLD — независимый каталог AI-инструментов, сравнения и практические инструкции на русском и английском.">
   <meta name="theme-color" content="#0b1020">
-  <title>AI WORLD — каталог AI-инструментов</title>
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://amunin38-blip.github.io/ai-world/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI WORLD — каталог AI-инструментов">
+  <meta property="og:description" content="Найди AI-инструменты для текста, изображений, видео, аудио и продуктивности. Каталог и практические гайды на русском и английском.">
+  <meta property="og:url" content="https://amunin38-blip.github.io/ai-world/">
+  <meta name="twitter:card" content="summary">
+  <title>AI WORLD — каталог AI-инструментов и нейросетей</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AI WORLD",
+    "url": "https://amunin38-blip.github.io/ai-world/",
+    "description": "Независимый двуязычный каталог AI-инструментов и практических инструкций.",
+    "inLanguage": ["ru", "en"]
+  }
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -31,7 +48,20 @@
 <section id="catalog" class="section">
   <div class="section-head"><div class="eyebrow" data-i18n="directory">ДИРЕКТОРИЯ</div><h2 data-i18n="catalogTitle">Популярные инструменты</h2><span id="resultCount" class="count"></span></div>
   <div class="filters"><label for="categorySelect" data-i18n="filterLabel">Категория</label><select id="categorySelect"><option value="all" data-i18n="allCategories">Все категории</option><option value="text">Текст / Text</option><option value="image">Изображения / Images</option><option value="video">Видео / Video</option><option value="audio">Аудио / Audio</option><option value="productivity">Продуктивность / Productivity</option></select><select id="priceSelect" aria-label="Pricing"><option value="all" data-i18n="anyPrice">Любая модель оплаты</option><option value="free" data-i18n="free">Есть бесплатный тариф</option><option value="paid" data-i18n="paid">Платный</option></select></div>
-  <div id="toolGrid" class="tool-grid"></div><p id="emptyState" class="empty" hidden data-i18n="empty">Ничего не найдено. Попробуй изменить запрос или фильтр.</p>
+  <div id="toolGrid" class="tool-grid">
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">✦</div><div><div class="tool-name">ChatGPT</div><div class="tool-cat">Текст / Text</div></div></div><p class="tool-desc">Универсальный AI-помощник для текстов, идей, анализа и задач.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">✳</div><div><div class="tool-name">Claude</div><div class="tool-cat">Текст / Text</div></div></div><p class="tool-desc">Помощник для письма, анализа документов и сложных рассуждений.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://claude.ai" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">✧</div><div><div class="tool-name">Gemini</div><div class="tool-cat">Текст / Text</div></div></div><p class="tool-desc">AI-сервис Google для вопросов, исследований и творческих задач.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">🎨</div><div><div class="tool-name">Midjourney</div><div class="tool-cat">Изображения / Images</div></div></div><p class="tool-desc">Создание изображений по текстовым описаниям.</p><div class="tool-bottom"><span class="price paid">Платный</span><a class="visit" href="https://www.midjourney.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">🪄</div><div><div class="tool-name">Adobe Firefly</div><div class="tool-cat">Изображения / Images</div></div></div><p class="tool-desc">Генерация и редактирование изображений с инструментами Adobe.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://firefly.adobe.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">🔤</div><div><div class="tool-name">Ideogram</div><div class="tool-cat">Изображения / Images</div></div></div><p class="tool-desc">Генерация изображений и дизайна, включая текст на картинках.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://ideogram.ai" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">🎬</div><div><div class="tool-name">Runway</div><div class="tool-cat">Видео / Video</div></div></div><p class="tool-desc">AI-инструменты для создания и редактирования видео.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://runwayml.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">▶</div><div><div class="tool-name">Pika</div><div class="tool-cat">Видео / Video</div></div></div><p class="tool-desc">Создание коротких видеороликов из текста и изображений.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://pika.art" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">🎙</div><div><div class="tool-name">ElevenLabs</div><div class="tool-cat">Аудио / Audio</div></div></div><p class="tool-desc">Синтез речи, озвучка и работа с голосом.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">♫</div><div><div class="tool-name">Suno</div><div class="tool-cat">Аудио / Audio</div></div></div><p class="tool-desc">Создание песен и музыкальных идей с помощью ИИ.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://suno.com" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">⌕</div><div><div class="tool-name">Perplexity</div><div class="tool-cat">Продуктивность / Productivity</div></div></div><p class="tool-desc">Поиск и исследование тем с ответами и ссылками на источники.</p><div class="tool-bottom"><span class="price">Есть бесплатный тариф</span><a class="visit" href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+    <article class="tool-card"><div class="tool-top"><div class="tool-logo">▣</div><div><div class="tool-name">Notion AI</div><div class="tool-cat">Продуктивность / Productivity</div></div></div><p class="tool-desc">Помощь с заметками, документами и организацией работы.</p><div class="tool-bottom"><span class="price paid">Платный</span><a class="visit" href="https://www.notion.so/product/ai" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a></div></article>
+  </div><p id="emptyState" class="empty" hidden data-i18n="empty">Ничего не найдено. Попробуй изменить запрос или фильтр.</p>
 </section>
 <section id="guides" class="section">
   <div class="eyebrow" data-i18n="learn">БАЗА ЗНАНИЙ</div><h2 data-i18n="guidesTitle">Начни пользоваться ИИ</h2>
